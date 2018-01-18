@@ -1,4 +1,4 @@
-# Opening a desktop program
+# Introduction
 
 The steps below help you open a desktop program with a Custom Right-Click Menu context menu item.
 To do this your first of all need to link that program to a URI scheme, which you can then use in a link type menu item, just like a normal URL. Currently there's only a guide for how to do this on Windows (as I don't own a mac).
