@@ -1,1 +1,3 @@
-Welcome to the CustomRightClickMenu wiki!
+# Tutorials
+
+* [Opening a desktop program](Opening-a-desktop-program.md)
