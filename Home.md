@@ -1,3 +1,3 @@
 # Tutorials
 
-* [Opening a desktop program](Opening-a-desktop-program.md)
+* [Opening a desktop program](https://github.com/SanderRonde/CustomRightClickMenu/wiki/Opening-a-desktop-program)
