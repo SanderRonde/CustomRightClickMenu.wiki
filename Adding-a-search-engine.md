@@ -7,7 +7,7 @@ The steps below help you create a search engine in the Custom Right-Click Menu c
 1. Open the options page
 2. Create a new link item by clicking on the "add" button under "Editing the CRM"
 3. Change the link to a script by hovering over the blue part, clicking and then selecting "script"
-![changing the type to script](./images/shared/change-to-script.gif)
+![changing the type to script](./images/shared/change-to-script.webp)
 
 4. Start editing the new script node by clicking on it
 ![opening a script node](./images/shared/open-script-node.gif)
