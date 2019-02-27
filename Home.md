@@ -5,3 +5,5 @@
 * [Adding a search engine](https://github.com/SanderRonde/CustomRightClickMenu/wiki/Adding-a-search-engine)
 
 * [Searching multiple websites for a single word](https://github.com/SanderRonde/CustomRightClickMenu/wiki/Creating-a-multi-search-engine)
+
+* [Moving items around the CRM, adding new ones and how to use menus](https://github.com/SanderRonde/CustomRightClickMenu/wiki/Moving-items-around-the-CRM)
