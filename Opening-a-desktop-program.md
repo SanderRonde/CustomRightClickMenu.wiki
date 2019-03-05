@@ -95,4 +95,8 @@ C:\Program Files (x86)\Google\Chrome\Application\chrome.exe --incognito "www.goo
 14. Select the "command" folder and change its "(Default)" value again. Set it to the command we just created.
 15. Test your scheme
 
-16. (optional) In order get some more help regarding the script you downloaded, run it on the command line with the "-h" parameter
+16. (optional) If you want the data you enter to contain slashes, and for that data to not be split up (for example a URL), add "-s" after the script in the command (see below). In this scenario, calling myscheme://www.google.com/search would result in chrome being called with "www.google.com/search" as a parameter instead of with just "www.google.com"
+```
+"python" "C:\Users\me\scripts\urischeme-filter.py" "-s" "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "--incognito" "#1"
+```
+17. (optional) In order get some more help regarding the script you downloaded, run it on the command line with the "-h" parameter
