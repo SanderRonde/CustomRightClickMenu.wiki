@@ -64,3 +64,35 @@ With this method you can manually add the key/value pair. This also allows you t
 ![Enter the scheme](./images/opening-a-desktop-program/windows-8.png)
 
 15. Press save and test it.
+
+
+## Passing arguments to the program
+
+You can pass arguments to the program you want to call by adding "%1" at the end of the command in regedit as seen above. Unfortunately, this "%1" will be replaced with the full scheme. Most programs don't expect the full scheme as a parameter. For example, if you want to open www.google.com in chrome, you would normally run `chrome.exe "www.google.com"`. The problem however, is that the "%1" is replaced with the full scheme. So if you call myscheme://www.google.com, chrome is called as `chrome.exe myscheme://www.google.com` and it doesn't know what to do with that. 
+
+I've created a little python script to fix this problem [over here](https://gist.github.com/SanderRonde/4c0ef890bcf3df89864678dfa7204f08). Simply download the script and install python if you haven't already. Instead of calling the program you want to execute directly, use the following steps to pass the output you want to pass to the program.
+
+This tutorial takes starts after step 7 in "Manually adding the key value pair" tutorial.
+
+8. Get the full command you want to execute and put in some filler values for values that should be substituted. The example command we'll use is 
+```
+C:\Program Files (x86)\Google\Chrome\Application\chrome.exe --incognito "www.google.com"
+```
+9. Surround any separate part that is not already in quotes with quotes: 
+```
+"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "--incognito" "www.google.com"
+```
+10. Replace the values that you want to be substituted with a hash (#) immediately followed by a number, starting at one. For example the first passed value would be replaced with #1, the second one with #2 and the third one with #3. This results in 
+```
+"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "--incognito" "#1"
+```
+11. (optional) install python if you haven't already. If you're wondering whether to install 2.7 or 3.*, both are fine.
+12. Download [the python script](https://gist.github.com/SanderRonde/4c0ef890bcf3df89864678dfa7204f08), place it somewhere and copy its location.
+13. Prepend the word python in quotes followed by the path of the script in quotes to the command we just created.
+```
+"python" "C:\Users\me\scripts\urischeme-filter.py" "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "--incognito" "#1"
+```
+14. Select the "command" folder and change its "(Default)" value again. Set it to the command we just created.
+15. Test your scheme
+
+16. (optional) In order get some more help regarding the script you downloaded, run it on the command line with the "-h" parameter
