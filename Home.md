@@ -1,3 +1,5 @@
+## [Why the extension isn't being updated often anymore](https://github.com/SanderRonde/CustomRightClickMenu/wiki/Why-the-extension-isn't-being-updated-(often)-any-more)
+
 # Tutorials
 
 * [Opening a desktop program](https://github.com/SanderRonde/CustomRightClickMenu/wiki/Opening-a-desktop-program)
