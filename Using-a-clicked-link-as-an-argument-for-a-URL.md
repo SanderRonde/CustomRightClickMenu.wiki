@@ -7,7 +7,7 @@ A common use case seems to be the pasting of URLs of links into another URL and 
 1. First of all create a new script-type menu item
 2. Select only the link-type content type, such that the right-click menu entry only shows up when clicking links.
 
-![selecting the link content type](./images\using-clicked-link\link-only.png)
+![selecting the link content type](./images/using-clicked-link/link-only.png)
 
 3. Paste in the following script
 ```js
