@@ -74,15 +74,15 @@ I've created a little python script to fix this problem [over here](https://gist
 
 This tutorial takes starts after step 7 in "Manually adding the key value pair" tutorial.
 
-8. Get the full command you want to execute and put in some filler values for values that should be substituted. The example command we'll use is 
+8. Get the full command you want to execute. The example command we'll use is the one below, where we want to dynamically choose the URL to open. So we want `myscheme://about:blank` to open the `about:blank` page in chrome. To do so, we'll first put in a filler value, which is in this case `about:blank`.
 ```
-C:\Program Files (x86)\Google\Chrome\Application\chrome.exe --incognito "www.google.com"
+C:\Program Files (x86)\Google\Chrome\Application\chrome.exe --incognito "about:blank"
 ```
 9. Surround any separate part that is not already in quotes with quotes: 
 ```
-"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "--incognito" "www.google.com"
+"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "--incognito" "about:blank"
 ```
-10. Replace the values that you want to be substituted with a hash (#) immediately followed by a number, starting at one. For example the first passed value would be replaced with #1, the second one with #2 and the third one with #3. This results in 
+10. Replace the values that you want to be substituted with a hash (#) immediately followed by a number, starting at one. For example the first passed value would be replaced with #1, the second one with #2 and the third one with #3. Since the value we want to choose dynamically is `about:blank`, we end up with the following:
 ```
 "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" "--incognito" "#1"
 ```
